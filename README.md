@@ -15,7 +15,7 @@
 
 ## 📖 A obra
 
-- **305 pages**, each anchored in the sealed receipt chain (Z-QEA: SHA3-256 + ML-DSA-44)
+- **315 pages**, each anchored in the sealed receipt chain (Z-QEA: SHA3-256 + ML-DSA-44)
 - **24 sealed hardware receipts** — every experiment, every refusal, every refutation
 - The trivalent philosophy: **1 / 0 / REFUSED** — with the margin declared *before* the data
 - The Shot Auditor that saved **75% of a sealed quantum budget** on real hardware
@@ -28,7 +28,7 @@
 
 | Edição | Arquivo |
 |---|---|
-| 📕 PDF completo (305 pp.) | [THE-ZYQL-ZEPHIRUM-CODE.pdf](THE-ZYQL-ZEPHIRUM-CODE.pdf) |
+| 📕 PDF completo (315 pp.) | [THE-ZYQL-ZEPHIRUM-CODE.pdf](THE-ZYQL-ZEPHIRUM-CODE.pdf) |
 | 🌐 HTML (Open Graph) | [THE-ZYQL-ZEPHIRUM-CODE.html](THE-ZYQL-ZEPHIRUM-CODE.html) |
 
 ## 📚 DOI oficial (registro científico)
