@@ -77,5 +77,32 @@ class LinksRelativos(unittest.TestCase):
                 self.assertTrue(os.path.exists(os.path.join(RAIZ, alvo)), f"link quebrado: {alvo}")
 
 
+class DOIUnico(unittest.TestCase):
+    """O README declarava DOI e o CITATION calava: um artefato negava o outro.
+
+    Medido em 02/12/2026, sem depender de rede no teste:
+    DataCite devolve 200 para 10.5281/zenodo.23676737 (titulo, tipo Book, 2026),
+    doi.org devolve 302 para zenodo.org/doi/..., e a pagina do registro devolve
+    200 a agente de navegador. O 403 de 01/12 era bloqueio de bot, nao link morto.
+    """
+
+    PADRAO = r"10\.5281/zenodo\.\d{6,}"
+
+    def test_readme_declara_doi(self):
+        self.assertRegex(ler(README), self.PADRAO, "README sem DOI no formato 10.5281/zenodo.N")
+
+    def test_citation_declara_o_mesmo_doi(self):
+        no_readme = set(re.findall(self.PADRAO, ler(README)))
+        no_citation = set(re.findall(self.PADRAO, ler(CITATION)))
+        self.assertTrue(no_citation, "CITATION sem campo doi")
+        self.assertEqual(no_readme, no_citation, "DOI diverge entre README e CITATION")
+
+    def test_readme_usa_o_resolvedor_canonico(self):
+        texto = ler(README)
+        doi = sorted(set(re.findall(self.PADRAO, texto)))[0]
+        self.assertIn(f"https://doi.org/{doi}", texto,
+                      "README deve linkar doi.org: o dominio do registro pode bloquear bot")
+
+
 if __name__ == "__main__":
     unittest.main()

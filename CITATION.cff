@@ -5,6 +5,7 @@ abstract: "Book of the trivalent language, anchored on sealed receipts"
 version: 1.0.0
 date-released: 2026-10-31
 license: Apache-2.0
+doi: "10.5281/zenodo.23676737"
 authors:
   - family-names: dos Anjos
     given-names: Maria Clara

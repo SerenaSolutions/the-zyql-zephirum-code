@@ -33,7 +33,7 @@
 
 ## 📚 DOI oficial (registro científico)
 
-**DOI: 10.5281/zenodo.23676737** — [zenodo.org/records/23676737](https://zenodo.org/records/23676737)
+**DOI: 10.5281/zenodo.23676737** — [resolvedor oficial](https://doi.org/10.5281/zenodo.23676737) · [registro no Zenodo](https://zenodo.org/records/23676737)
 O livro está registrado como publicação científica citável, com arquivo aberto.
 
 ## 🔎 Verifique você mesmo
